@@ -1,0 +1,14 @@
+node_modules
+.output
+.tanstack
+.env
+data/
+.test-data/
+test-results/
+playwright-report/
+coverage/
+*.log
+.DS_Store
+.vscode
+.idea
+bun.lockb

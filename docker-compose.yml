@@ -1,0 +1,22 @@
+services:
+  fleur:
+    build: .
+    image: fleur:local
+    ports:
+      - "${APP_PORT:-3000}:3000"
+    environment:
+      PUID: ${PUID:-1000}
+      PGID: ${PGID:-1000}
+      DATABASE_PATH: /data/fleur.db
+      TZ: UTC
+      PERENUAL_API_KEY: ${PERENUAL_API_KEY:-}
+      PERENUAL_BASE_URL: ${PERENUAL_BASE_URL:-https://perenual.com/api}
+      PERENUAL_DAILY_LIMIT: ${PERENUAL_DAILY_LIMIT:-100}
+    volumes:
+      - fleur-data:/data
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  fleur-data:
