@@ -153,6 +153,21 @@ data directory, then drops to `PUID`/`PGID` (default 1000:1000) with `setpriv`.
 A restored volume with foreign ownership is re-chowned automatically. The
 compose service runs with `no-new-privileges` and `restart: unless-stopped`.
 
+### Customising
+
+Everything above has a working default, so `docker compose up -d --build` just
+works. To change the published port or who owns the data, create a `.env` file
+next to `docker-compose.yml` (compose reads it automatically):
+
+```sh
+APP_PORT=3000          # host port the app is published on
+PUID=1000              # UID that owns /data — match your user's id
+PGID=1000              # GID that owns /data
+PERENUAL_API_KEY=      # optional: enables live care-data lookups
+```
+
+Check your IDs with `id -u` and `id -g`.
+
 To back up, stop the container and copy the volume (the database, WAL and shared
 memory files together):
 
