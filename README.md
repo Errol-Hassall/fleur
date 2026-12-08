@@ -5,6 +5,43 @@ are growing, see what needs water or food today, check whether a plant suits you
 winter climate before you buy it, and get a nudge when your favourite annuals are
 back in season. Everything lives in one SQLite file on your own machine.
 
+## Screenshots
+
+**Dashboard** — what needs water or food today (most overdue first), annuals that
+are in season or coming up for replanting, and recent activity across the garden.
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+**My plants** — every logged plant grouped by status, with zone-fit badges
+(Good fit / Tough in your zone) and favourites flagged.
+
+![My plants](docs/screenshots/plants.png)
+
+**Plant page** — profile merged from catalog and enrichment, care buttons with the
+full history, progress photos with captions, and the seed-packet photo kept beside
+the profile.
+
+![Plant page](docs/screenshots/plant-basil.png)
+
+**Logging a plant** — pick from the curated catalog (care cadences prefilled) or
+add by hand; indoor plants skip the frost check entirely.
+
+![New plant](docs/screenshots/new-plant.png)
+
+**Catalog** — searchable reference for 43 beginner-friendly plants, filterable by
+category and indoor/outdoor.
+
+![Catalog](docs/screenshots/catalog.png)
+
+**Catalog detail** — full profile with timing, care, hardiness, companions and a
+prominent safety panel for anything poisonous to humans or pets.
+
+![Catalog detail](docs/screenshots/catalog-tomato.png)
+
+**Settings** — garden details, the winter zone pick, and enrichment status.
+
+![Settings](docs/screenshots/settings.png)
+
 ## Features
 
 **Garden setup**
